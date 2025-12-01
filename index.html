@@ -1,0 +1,245 @@
+<html><head>
+  <title>Juliana Amblard</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+  body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+  .w3-row-padding img {margin-bottom: 12px}
+  /* Set the width of the sidebar to 120px */
+  .w3-sidebar {width: 120px;background: #222;}
+  /* Add a left margin to the "page content" that matches the width of the sidebar (120px) */
+  #main {margin-left: 120px}
+  /* Remove margins from "page content" on small screens */
+  @media only screen and (max-width: 600px) {#main {margin-left: 0}}
+  </style>
+</head>
+<body class="w3-black">
+
+<!-- Icon Bar (Sidebar - hidden on small screens) -->
+<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
+<!-- Avatar image in top left corner -->
+<img src="./images/me.png" style="width:100%">
+<a href="#" class="w3-bar-item w3-button w3-padding-large w3-black">
+  <i class="fa fa-home w3-xxlarge"></i>
+  <p>HOME</p>
+</a>
+<a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+  <i class="fa fa-user w3-xxlarge"></i>
+  <p>ABOUT</p>
+</a>
+<a href="#workshops" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+  <i class="fa fa-eye w3-xxlarge"></i>
+  <p>WORKSHOPS</p>
+</a>
+<a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
+  <i class="fa fa-envelope w3-xxlarge"></i>
+  <p>CONTACT</p>
+</a>
+</nav>
+
+<!-- Navbar on small screens (Hidden on medium and large screens) -->
+<div class="w3-top w3-hide-large w3-hide-medium" id="myNavbar">
+<div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+  <a href="#" class="w3-bar-item w3-button" style="width:25% !important">HOME</a>
+  <a href="#about" class="w3-bar-item w3-button" style="width:25% !important">ABOUT</a>
+  <a href="#photos" class="w3-bar-item w3-button" style="width:25% !important">PROJECTS</a>
+  <a href="#contact" class="w3-bar-item w3-button" style="width:25% !important">CONTACT</a>
+</div>
+</div>
+
+<!-- Page Content -->
+<div class="w3-padding-large" id="main">
+<!-- Header/Home -->
+<header class="w3-container w3-padding-32 w3-center w3-black" id="home">
+  <h1 class="w3-jumbo"><span class="w3-hide-small">I'm</span> Juliana Amblard.</h1>
+  <p>Web developper and Digital Animator.</p>
+  <img src="./images/me.png" alt="boy" class="w3-image" width="200" height="200">
+</header>
+
+<!-- About Section -->
+<div class="w3-content w3-justify w3-text-grey w3-padding-64" id="about">
+  <h2 class="w3-text-light-grey">My Name</h2>
+  <hr style="width:200px" class="w3-opacity">
+  <p>
+    My name is Juliana Amblard, and I'm a computer engineer (Master's degree in Information and Communication Technology). 
+    I'm passionate about children, animals, and nature. I worked for several years in private companies as a web developer. 
+    I want to continue web development and also prepare future generations by combining my work with my love for children, 
+    teaching them and introducing them to computers from a young age using age-appropriate, 
+    screen-free methods that respect their well-being and healthy development.
+  </p>
+  <h3 class="w3-padding-16 w3-text-light-grey">My Skills</h3>
+  <p class="w3-wide">Web development</p>
+  <div class="w3-white">
+    <div class="w3-dark-grey" style="height:28px;width:95%"></div>
+  </div>
+  <p class="w3-wide">Workshops</p>
+  <div class="w3-white">
+    <div class="w3-dark-grey" style="height:28px;width:90%"></div>
+  </div>
+  <p class="w3-wide">Web Design</p>
+  <div class="w3-white">
+    <div class="w3-dark-grey" style="height:28px;width:85%"></div>
+  </div>
+  <br>
+
+  <a class="w3-button w3-light-grey w3-padding-large w3-section" href="./files/CV_JA_2025_08.pdf" download="CV_JA">
+    <i class="fa fa-download"></i> Download Resume
+  </a>
+  
+  <!-- Grid for pricing tables -->
+  <!--<h3 class="w3-padding-16 w3-text-light-grey">My Price</h3>
+  <div class="w3-row-padding" style="margin:0 -16px">
+    <div class="w3-half w3-margin-bottom">
+      <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+        <li class="w3-dark-grey w3-xlarge w3-padding-32">Basic</li>
+        <li class="w3-padding-16">Web Design</li>
+        <li class="w3-padding-16">Photography</li>
+        <li class="w3-padding-16">5GB Storage</li>
+        <li class="w3-padding-16">Mail Support</li>
+        <li class="w3-padding-16">
+          <h2>$ 10</h2>
+          <span class="w3-opacity">per month</span>
+        </li>
+        <li class="w3-light-grey w3-padding-24">
+          <button class="w3-button w3-white w3-padding-large w3-hover-black">Sign Up</button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="w3-half">
+      <ul class="w3-ul w3-white w3-center w3-opacity w3-hover-opacity-off">
+        <li class="w3-dark-grey w3-xlarge w3-padding-32">Pro</li>
+        <li class="w3-padding-16">Web Design</li>
+        <li class="w3-padding-16">Photography</li>
+        <li class="w3-padding-16">50GB Storage</li>
+        <li class="w3-padding-16">Endless Support</li>
+        <li class="w3-padding-16">
+          <h2>$ 25</h2>
+          <span class="w3-opacity">per month</span>
+        </li>
+        <li class="w3-light-grey w3-padding-24">
+          <button class="w3-button w3-white w3-padding-large w3-hover-black">Sign Up</button>
+        </li>
+      </ul>
+    </div>-->
+  <!-- End Grid/Pricing tables -->
+  <!--</div>-->
+  
+  <!-- Testimonials -->
+  <h3 class="w3-padding-24 w3-text-light-grey">My Reputation</h3>  
+  <p><span class="w3-large w3-margin-right">Géraldine Muzart.
+  </span></p><p>J’ai eu le plaisir de co-animer un stage de "codage sans écran" pour enfants de 8-12 ans, avec Juliana, et tout s’est parfaitement déroulé ! Juliana est douce, pédagogue et passionnée. Tout est remarquablement pensé :
+- son matériel en bois, ingénieux et esthétique,
+- ses animations originales (comme la théâtralisation du fonctionnement d’un ordinateur ou encore des tours de magie liés au algorithmes),
+- ses bricolages en lien avec l’informatique, notamment le bracelet de perles codé en binaire qui a eu beaucoup de succès auprès des enfants !
+Chaque matinée passée avec elle a été un vrai bonheur pour les enfants. Ils ont pu comprendre et expérimenter la logique du codage binaire de manière à la fois ludique, concrète et sensorielle.
+Je recommande vivement Juliana pour la qualité de son travail et l’enthousiasme qu’elle transmet !</p><br>
+  
+
+<h3 class="w3-padding-24 w3-text-light-grey">My Projects</h3>
+<div class="w3-row-padding" style="margin:0 -16px">
+  <div class="w3-half">
+    <span>
+      Creation of a website for my workshops.<br>
+      Technologies: HTML JS CSS
+      </span>
+    <img src="./images/website.png" style="width:100%">
+    <img src="./images/website-mobile.png" style="width:100%">
+  </div>
+
+  <div class="w3-half">
+    <span>
+      Creation of a website for my friend.<br>
+      Technologies: HTML JS CSS
+      </span>
+    <img src="./images/website-friend-0.png" style="width:100%">
+    <img src="./images/website-friend-2.png" style="width:100%">
+    <img src="./images/website-friend-price.png" style="width:100%">
+  </div>
+
+  <div class="w3-half" style="margin:50px 0 0 0">
+    <span>
+      Redesign at the backend and frontend levels to offer domain names.<br>
+      Technologies: HTML JS CSS AngularJS Angular PHP
+    </span>
+    <img src="./images/domains.png" style="width:100%">
+    <img src="./images/domains-suggestions.png" style="width:100%">
+    <img src="./images/domains-filter.png" style="width:100%">
+  </div>
+
+  <div class="w3-half">
+    <span>
+      Redesign of the plugin to manage software testing and addition of gamification and visualizations.<br>
+      Technologies: HTML JS CSS AngularJS PHP NodeJS
+    </span>
+    <img src="./images/tests.png" style="width:100%">
+    <img src="./images/visualization.png" style="width:100%">
+    <img src="./images/gamification.png" style="width:100%">
+  </div>
+
+  <div class="w3-half" style="margin:50px 0 0 0">
+    <span>
+      Research project on responsive visualizations.<br>
+      Technologies: HTML CSS Less JS D3.js.
+    </span>
+    <img src="./images/responsive-visualization.png" style="width:100%">
+    <img src="./images/responsive-visualization-mobile.png" style="width:100%">
+  </div>
+<!-- End photo grid -->
+</div>
+<!-- End About Section -->
+</div>
+
+<!-- Workshops Section -->
+<div class="w3-padding-64 w3-content" id="workshops">
+  <h2 class="w3-text-light-grey">My workshops</h2>
+  <hr style="width:200px" class="w3-opacity">
+  <div>
+    Léonard et Valentine souhaitent comprendre le monde informatique qui les entoure.
+    Ils explorent de nouveaux horizons à la recherche de réponses aux questions suivantes :
+    <ul>
+      <li>Qu'est-ce qu'un ordinateur ?</li>
+      <li>De quoi est-il composé ?</li>
+      <li>Comment foncitonne-t-il ?</li>
+      <li>Comment peut-on communiquer avec lui ?</li>
+      <li>Comment peut-on lui demander de résoudre des problèmes ?</li>
+      <li>Comment résoud-il ces problèmes ?</li>
+    </ul>
+    Si toi aussi tu es curieux comme Léonard et Valentine alors joins-toi à eux et part pour une grande aventure à leur découverte !
+  </div>
+  <h3 class="w3-text-light-grey">Suivez le guide !</h1>
+  <div>
+    Je suis l'animatrice de nos ateliers et je suis ravie de vous emmener
+    à la découverte de toutes les activités amusantes que j'ai préparées pour vous. 
+    N'hésitez pas à consulter les informations sur nos ateliers <a class="buttonWorkshop" href="https://juliana23.github.io/">par ici</a>. 
+  </div>
+<!-- End Workshops Section -->
+</div>
+
+<!-- Contact Section -->
+<div class="w3-padding-64 w3-content w3-text-grey" id="contact">
+  <h2 class="w3-text-light-grey">Contact Me</h2>
+  <hr style="width:200px" class="w3-opacity">
+
+  <div class="w3-section">
+    <p><i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Nernier, FR</p>
+    <p><i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Phone: +33 786840288</p>
+    <p><i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"> </i> Email: juliana.amblard@mail.com</p>
+  </div><br>
+<!-- End Contact Section -->
+</div>
+
+<!-- Footer. This section contains an ad for W3Schools Spaces. You can leave it to support us. -->
+<footer class="w3-content w3-padding-64 w3-text-grey w3-xlarge">
+<!-- End footer -->
+</footer>
+
+<!-- END PAGE CONTENT -->
+</div>
+
+
+
+</body></html>
